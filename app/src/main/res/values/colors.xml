@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ====== Couleurs Material par défaut (générées) ====== -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ====== Palette pastel pour ton app ====== -->
+    <color name="pastel_yellow">#FFF9C4</color>   <!-- jaune très doux -->
+    <color name="pastel_orange">#FFE0B2</color>   <!-- orange pêche -->
+    <color name="pastel_blue">#CFEFFF</color>     <!-- bleu ciel -->
+    <color name="pastel_green">#C8E6C9</color>    <!-- vert menthe -->
+    <color name="pastel_pink">#FFD6E8</color>     <!-- rose clair -->
+    <color name="pastel_bg">#FFFDF8</color>       <!-- fond général -->
+    <color name="pastel_card">#FFFFFFFF</color>   <!-- cartes / panneaux -->
+    <color name="pastel_accent">#FFB74D</color>   <!-- bouton / accent -->
+
+    <!-- ====== Texte ====== -->
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#607D8B</color>
+    <!-- Alias pour compatibilité avec le thème -->
+    <color name="colorTextPrimary">@color/text_primary</color>
+    <color name="colorBackground">@color/pastel_bg</color>
+
+
+    <!-- ====== Compatibilité avec anciens noms ====== -->
+    <!-- Thème principal -->
+    <color name="colorPrimary">@color/pastel_yellow</color>
+    <color name="colorPrimaryDark">#FBC02D</color>
+    <color name="colorAccent">@color/pastel_orange</color>
+
+    <!-- Boutons -->
+    <color name="colorButton">@color/pastel_orange</color>
+    <color name="colorButtonText">@color/white</color>
+
+    <!-- Bottom navigation -->
+    <color name="bottomNavBackground">@color/white</color>
+
+    <!-- ====== Nouvelles couleurs utilisées dans tes layouts ====== -->
+    <!-- Étoiles / points -->
+    <color name="colorStar">#FFC857</color>
+
+    <!-- Pastels spécifiques nommés -->
+    <color name="colorSoftPink">@color/pastel_pink</color>
+    <color name="colorSoftOrange">@color/pastel_orange</color>
+    <color name="colorSoftBlue">@color/pastel_blue</color>
+
+    <!-- Badge de verrouillage / petits ronds cyan -->
+    <color name="colorLockBg">#B2EBF2</color>
+    <!-- Couleur de fond des cartes (modules, profil, etc.) -->
+    <color name="colorCard">#FFFFFFFF</color> <!-- blanc ou très clair, tu peux ajuster -->
+
+    <!-- Texte secondaire (sous-titres, petites infos) -->
+    <color name="colorTextSecondary">#607D8B</color> <!-- gris bleu doux -->
+
+
+
+</resources>

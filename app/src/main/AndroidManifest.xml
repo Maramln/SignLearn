@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.signlearn">
+
+    <application
+        android:name=".SignLearnApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SignLearn"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SignLearn">
+        <activity
+            android:name=".ProfilActivity"
+            android:exported="false">
+            <meta-data
+                android:name="android.app.lib_name"
+                android:value="" />
+        </activity>
+        <!-- Écran de connexion = point d'entrée de l'app -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Inscription -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" /> <!-- Liste des modules -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" /> <!-- Leçon -->
+        <activity
+            android:name=".Activity_lesson"
+            android:exported="false" /> <!-- Quiz -->
+        <activity
+            android:name=".Activity_quiz"
+            android:exported="false" />
+    </application>
+
+</manifest>
